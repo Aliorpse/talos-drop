@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/talos-drop",
+    "crates/talos-drop-exe",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+talos-drop = { path = "crates/talos-drop" }
+windows-sys = "0.59"
